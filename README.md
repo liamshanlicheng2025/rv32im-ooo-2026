@@ -1,6 +1,6 @@
 # RV32IM 双发射乱序处理器
 
-顶层为 `verilog/student_top.v`，RTL 清单见 `verilog/filelist.f`，默认参数见 `verilog/params.vh`。采用课程提供的 AXI4-Lite 接口和评测框架。
+顶层是 `verilog/student_top.v`，RTL 清单见 `verilog/filelist.f`，默认参数见 `verilog/params.vh`。采用课程提供的 AXI4-Lite 接口和评测框架。
 
 ## 构建与复测
 
